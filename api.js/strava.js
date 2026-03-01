@@ -1,4 +1,5 @@
 export default async function handler(req, res) {
+  const a = 123;
   const { path, method = "GET", body } = req.body;
 
   const response = await fetch(`https://www.strava.com/api/v3/${path}`, {
